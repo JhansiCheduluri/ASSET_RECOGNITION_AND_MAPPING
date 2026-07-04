@@ -1,0 +1,66 @@
+# ==============================
+
+# Core AI & Deep Learning
+
+# ==============================
+
+ultralytics
+torch
+torchvision
+
+# ==============================
+
+# Computer Vision
+
+# ==============================
+
+opencv-python
+Pillow
+
+# ==============================
+
+# Data Processing
+
+# ==============================
+
+numpy
+pandas
+
+# ==============================
+
+# Visualization
+
+# ==============================
+
+plotly
+matplotlib
+
+# ==============================
+
+# GIS Mapping
+
+# ==============================
+
+folium
+streamlit-folium
+shapely
+
+# ==============================
+
+# Streamlit Dashboard
+
+# ==============================
+
+streamlit
+streamlit-aggrid
+streamlit-option-menu
+
+# ==============================
+
+# Utilities
+
+# ==============================
+
+PyYAML
+requests
+tqdm

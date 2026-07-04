@@ -1,0 +1,509 @@
+# 🏪 Street Vendor Detection and District-Wise Analytics System
+
+An AI-powered application that detects street vendors using **YOLOv11**, generates **district-wise analytics**, visualizes vendor distribution through **GIS maps**, and presents insights using an interactive **Streamlit dashboard**.
+
+---
+
+# 📑 Table of Contents
+
+* [📖 Project Overview](#-project-overview)
+* [✨ Key Features](#-key-features)
+* [🏗️ System Architecture](#️-system-architecture)
+* [🔄 Project Workflow](#-project-workflow)
+* [🛠️ Technology Stack](#️-technology-stack)
+* [📂 Project Structure](#-project-structure)
+* [📊 Dataset Information](#-dataset-information)
+* [🤖 Model Information](#-model-information)
+* [💻 Dashboard Modules](#-dashboard-modules)
+* [⚙️ Installation](#️-installation)
+* [🚀 Usage](#-usage)
+* [📈 Results](#-results)
+* [🔮 Future Enhancements](#-future-enhancements)
+* [🙏 Acknowledgements](#-acknowledgements)
+* [👨‍💻 Author](#-author)
+
+---
+
+# 📖 Project Overview
+
+Street vendors are an important part of urban economies, but collecting and analyzing vendor information manually is time-consuming and inefficient.
+
+This project automates the entire process using **YOLOv11 Object Detection** to identify street vendors from images. The detected information is further processed to generate **district-wise analytics**, visualize vendor distribution through **GIS maps**, and present meaningful insights using an interactive **Streamlit dashboard**.
+
+### 🎯 Project Goals
+
+* 🤖 Detect street vendors from images using AI.
+* 🏷️ Classify vendors into five different categories.
+* 📊 Generate district-wise vendor analytics.
+* 🗺️ Visualize vendor distribution using GIS.
+* 💻 Provide an interactive dashboard for analysis and reporting.
+
+---
+
+# ✨ Key Features
+
+The system combines **Artificial Intelligence**, **GIS**, and **Data Analytics** to provide an end-to-end solution for street vendor detection and monitoring.
+
+## 🤖 AI-Powered Detection
+
+* Detects street vendors using the **YOLOv11** object detection model.
+* Supports real-time image-based detection.
+* Displays bounding boxes with confidence scores.
+
+## 🏷️ Multi-Class Recognition
+
+The model detects the following vendor categories:
+
+* 🍎 Fruit Vendor
+* 🥬 Vegetable Vendor
+* 🌸 Flower Vendor
+* 👕 Cloth Vendor
+* 🛞 Tyre Shop
+
+## 📊 District-wise Analytics
+
+* Generates vendor statistics for each district.
+* Provides category-wise vendor distribution.
+* Displays summary reports and KPIs.
+* Enables district-to-district comparison.
+
+## 🗺️ GIS Visualization
+
+* Interactive district maps using **Folium**.
+* GeoJSON-based district boundary visualization.
+* Displays vendor distribution geographically.
+
+## 💻 Interactive Dashboard
+
+* Image upload and vendor detection.
+* District analytics dashboard.
+* GIS visualization.
+* Interactive charts and reports.
+* User-friendly interface built with **Streamlit**.
+
+---
+
+# 🏗️ System Architecture
+
+The system follows a modular architecture that integrates **data preparation**, **YOLOv11 object detection**, **district-wise analytics**, **GIS visualization**, and an **interactive Streamlit dashboard** into a single workflow.
+
+
+
+## 🧩 Core Components
+
+| Component              | Description                                                  |
+| ---------------------- | ------------------------------------------------------------ |
+| 📂 Data Preparation    | Collects, annotates, and prepares the dataset for training.  |
+| 🤖 YOLOv11 Model       | Detects street vendors from input images.                    |
+| 📊 Analytics Engine    | Generates district-wise statistics and reports.              |
+| 🗺️ GIS Module         | Visualizes vendor distribution using district maps.          |
+| 💻 Streamlit Dashboard | Displays detection results, analytics, charts, and GIS maps. |
+
+### ✨ Highlights
+
+* 📦 Modular and scalable architecture.
+* 🔄 Smooth data flow between all modules.
+* 🚀 Easy to maintain and extend with new features.
+
+---
+
+# 🔄 Project Workflow
+
+The project follows a structured workflow that transforms raw street vendor images into meaningful analytical insights through AI, GIS, and an interactive dashboard.
+
+## 📐 Workflow Diagram
+
+
+## 🚀 Workflow Steps
+
+1. 📷 **Collect** street vendor images.
+2. 🏷️ **Annotate** images using Roboflow.
+3. 📂 **Prepare** the dataset in YOLO format.
+4. 🤖 **Train** the YOLOv11 object detection model.
+5. 🎯 **Detect** street vendors from input images.
+6. 📊 **Generate** district-wise analytics.
+7. 🗺️ **Visualize** vendor distribution using GIS maps.
+8. 💻 **Display** results through the Streamlit dashboard.
+
+### ✨ Workflow Summary
+
+```text
+📷 Collect Images
+        ↓
+🏷️ Annotate Dataset
+        ↓
+🤖 Train YOLOv11
+        ↓
+🎯 Detect Vendors
+        ↓
+📊 Generate Analytics
+        ↓
+🗺️ GIS Visualization
+        ↓
+💻 Interactive Dashboard
+```
+---
+
+# 🛠️ Technology Stack
+
+The project integrates modern AI, Computer Vision, GIS, and Data Analytics technologies to build an intelligent street vendor detection system.
+
+| Category                | Technologies          |
+| ----------------------- | --------------------- |
+| 💻 Programming Language | Python                |
+| 🤖 AI Model             | YOLOv11 (Ultralytics) |
+| 👁️ Computer Vision     | OpenCV                |
+| 📊 Data Analysis        | Pandas, NumPy         |
+| 📈 Data Visualization   | Plotly, Matplotlib    |
+| 🗺️ GIS & Mapping       | Folium, GeoJSON       |
+| 🎨 Dashboard            | Streamlit             |
+| 🏷️ Annotation Tool     | Roboflow              |
+| 🛠️ IDE                 | Visual Studio Code    |
+| 🔧 Version Control      | Git & GitHub          |
+| 💾 Operating System     | Windows 10/11         |
+
+### ✨ Why These Technologies?
+
+* 🤖 **YOLOv11** provides fast and accurate object detection.
+* 👁️ **OpenCV** handles image processing tasks.
+* 📊 **Pandas & NumPy** manage and analyze data efficiently.
+* 🗺️ **Folium** creates interactive GIS visualizations.
+* 📈 **Plotly** generates dynamic charts and graphs.
+* 💻 **Streamlit** powers the interactive web dashboard.
+
+
+---
+
+# 📂 Project Structure
+
+The project follows a modular architecture to keep the code organized, maintainable, and easy to understand.
+
+```text
+ASSET_RECOGNITION_AND_MAPPING/
+│
+├── 📁 configs/
+│   └── config.py
+│
+├── 📁 data/
+│   ├── dataset/
+│   ├── district_dataset/
+│   ├── images/
+│   ├── district_results.csv
+│   ├── district_vendor_locations.csv
+│   └── districts.csv
+│
+├── 📁 geo/
+│   └── ap_districts.geojson
+│
+├── 📁 models/
+│   ├── pretrained/
+│   │   └── yolo11n.pt
+│   └── runs/
+│
+├── 📁 src/
+│   ├── analytics/
+│   │   ├── district_results.py
+│   │   └── vendor_counter.py
+│   │
+│   ├── detection/
+│   │   └── train_yolo.py
+│   │
+│   ├── gis/
+│   │   ├── district_polygon.py
+│   │   ├── district_vendor_locations.py
+│   │   └── gis_visualization.py
+│   │
+│   ├── preprocessing/
+│   │   ├── dataset_distributor.py
+│   │   └── vendor_locations_generator.py
+│   │
+│   └── utils/
+│
+├── 📁 templates/
+│   └── district_vendor_map.html
+│
+├── 📄 .gitignore
+├── 📄 app.py
+├── 📄 README.md
+└── 📄 requirements.txt
+```
+📌 Folder Description
+Folder/File	Description
+📁 configs/	Stores project configuration files.
+📁 data/	Contains datasets, images, and generated CSV files.
+📁 docs/	Stores documentation, architecture diagrams, workflow diagrams, and screenshots.
+📁 geo/	Contains GeoJSON files used for GIS visualization.
+📁 models/	Stores pretrained models and trained YOLO model weights.
+📁 src/	Contains the core source code organized into different modules.
+📁 templates/	Stores HTML templates used for map visualization.
+📄 app.py	Entry point of the Streamlit dashboard.
+📄 README.md	Complete project documentation.
+📄 requirements.txt	List of required Python libraries.
+📄 .gitignore	Specifies files and folders ignored by Git.
+
+---
+
+# 📊 Dataset Information
+
+The performance of the YOLOv11 model depends on a well-prepared and accurately annotated dataset. The dataset used in this project consists of street vendor images collected from multiple sources and manually annotated for object detection.
+
+## 📂 Dataset Overview
+
+| Property             | Details          |
+| -------------------- | ---------------- |
+| 📷 Dataset Type      | Image Dataset    |
+| 🏷️ Annotation Tool  | Roboflow         |
+| 📦 Annotation Format | YOLO             |
+| 🎯 Task              | Object Detection |
+| 🤖 Model             | YOLOv11          |
+
+## 🏷️ Vendor Categories
+
+The model is trained to detect the following five vendor categories:
+
+* 🍎 Fruit Vendor
+* 🥬 Vegetable Vendor
+* 🌸 Flower Vendor
+* 👕 Cloth Vendor
+* 🛞 Tyre Shop
+
+## ⚙️ Dataset Preparation
+
+The dataset preparation process included:
+
+* 📷 Image collection from various sources.
+* 🏷️ Manual annotation using Roboflow.
+* 📂 Exporting annotations in YOLO format.
+* 🔄 Splitting the dataset into Training, Validation, and Testing sets.
+* ✅ Final preprocessing before model training.
+
+---
+
+# 🤖 Model Information
+
+The project uses the **YOLOv11 (You Only Look Once)** object detection model to identify and classify street vendors from images. The model is trained on a custom dataset containing five different vendor categories.
+
+## 🎯 Why YOLOv11?
+
+* ⚡ Fast and efficient object detection.
+* 🎯 High accuracy for real-time applications.
+* 📦 Lightweight architecture suitable for deployment.
+* 🚀 Optimized for both speed and performance.
+
+## 🏷️ Detected Classes
+
+| Class ID | Vendor Category     |
+| -------- | ------------------- |
+| 0        | 👕 Cloth Vendor     |
+| 1        | 🌸 Flower Vendor    |
+| 2        | 🍎 Fruit Vendor     |
+| 3        | 🛞 Tyre Shop        |
+| 4        | 🥬 Vegetable Vendor |
+
+## ⚙️ Model Pipeline
+
+```text
+Input Image
+      │
+      ▼
+YOLOv11 Object Detection
+      │
+      ▼
+Bounding Box Prediction
+      │
+      ▼
+Vendor Classification
+      │
+      ▼
+Detection Results
+```
+
+## 📌 Model Output
+
+The trained model provides:
+
+* 📍 Bounding box coordinates
+* 🏷️ Vendor category prediction
+* 📊 Confidence score for each detected object
+* 🖼️ Annotated output image with detection results
+
+---
+
+# 💻 Dashboard Modules
+
+The application is built using **Streamlit** and provides an intuitive interface for street vendor detection, district-wise analytics, GIS visualization, and data exploration.
+
+## 🏠 Dashboard Overview
+
+The home page provides a quick summary of the project along with key statistics and navigation to different modules.
+
+
+---
+
+## 🎯 YOLOv11 Vendor Detection
+
+This module allows users to upload an image and detect street vendors using the trained **YOLOv11** model. The detected objects are displayed with bounding boxes, confidence scores, and predicted vendor categories.
+
+
+---
+
+## 📊 District-wise Analytics
+
+Displays district-level vendor statistics using interactive charts, KPIs, and summary tables. Users can easily compare vendor distribution across different districts.
+
+
+---
+
+## 🗺️ GIS Visualization
+
+Visualizes the geographical distribution of detected vendors using interactive GIS maps integrated with district boundaries.
+
+
+---
+
+### ✨ Dashboard Highlights
+
+* 🤖 AI-powered street vendor detection
+* 📊 Interactive analytics and KPIs
+* 🗺️ GIS-based district visualization
+* 📈 Dynamic charts and reports
+* 💻 Simple and user-friendly interface
+
+---
+
+# 📈 Results
+
+The proposed system successfully detects street vendors from images and provides district-wise analytical insights through an interactive dashboard.
+
+## 🎯 Detection Result
+
+The trained **YOLOv11** model identifies street vendors by predicting their locations, vendor categories, and confidence scores.
+
+
+---
+
+## 📊 Key Outcomes
+
+* ✅ Accurate detection of five street vendor categories.
+* 📍 Bounding box visualization with confidence scores.
+* 📊 District-wise vendor analytics and comparison.
+* 🗺️ Interactive GIS-based vendor distribution.
+* 💻 Real-time visualization through the Streamlit dashboard.
+
+---
+
+## 🔍 Observations
+
+* 🚀 YOLOv11 provided fast and reliable object detection.
+* 📈 The dashboard made vendor analytics simple and interactive.
+* 🗺️ GIS visualization improved the understanding of vendor distribution across districts.
+* 📦 The modular architecture allows easy future expansion.
+
+---
+
+# ⚙️ Installation
+
+Follow the steps below to set up the project on your local machine.
+
+### 1️⃣ Clone the Repository
+
+```bash
+git clone  https://github.com/JhansiCheduluri
+ASSET_RECOGNITION_AND_MAPPING.git
+```
+
+### 2️⃣ Navigate to the Project Directory
+
+```bash
+cd ASSET_RECOGNITION_AND_MAPPING
+```
+
+### 3️⃣ Create a Virtual Environment *(Optional but Recommended)*
+
+```bash
+python -m venv venv
+```
+
+### 4️⃣ Activate the Virtual Environment
+
+**Windows**
+
+```bash
+venv\Scripts\activate
+```
+
+**Linux / macOS**
+
+```bash
+source venv/bin/activate
+```
+
+### 5️⃣ Install the Required Libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+# 🚀 Usage
+
+Run the Streamlit application using the following command:
+
+```bash
+streamlit run app.py
+```
+
+After the application starts, open your browser and navigate to:
+
+```text
+http://localhost:8501
+```
+
+The dashboard is now ready to use.
+
+---
+
+# 🔮 Future Enhancements
+
+The project has been designed with scalability in mind. Some potential improvements include:
+
+* 🌍 Expand the system to support all Indian states.
+* 🤖 Train the model with additional street vendor categories.
+* 📹 Support real-time detection using live camera feeds.
+* ☁️ Deploy the application on a cloud platform.
+* 📱 Develop a mobile-friendly version of the dashboard.
+* 📈 Integrate advanced analytics and reporting features.
+
+---
+
+# 🙏 Acknowledgements
+
+This project was developed as part of the **Summer Internship Program at the Indian Institute of Technology (IIT) Tirupati**.
+
+I would like to express my sincere gratitude to the mentors, faculty members, and the internship team at **IIT Tirupati** for their continuous guidance, valuable suggestions, and support throughout the development of this project.
+
+Their encouragement and technical insights played a significant role in the successful completion of this work.
+
+---
+
+# 👨‍💻 Author
+
+**Name:** *Jhansi Cheduluri*
+
+**Internship:** Summer Internship Program, IIT Tirupati
+
+**Project:** Street Vendor Detection and District-Wise Analytics System
+
+**GitHub:** https://github.com/JhansiCheduluri
+
+**LinkedIn:** https://www.linkedin.com/in/jhansi-cheduluri-00824b366?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
+---
+
+# 📄 License
+
+This project is intended for educational and research purposes.
+
+Feel free to use, modify, and extend this project with appropriate attribution to the original author.
+
